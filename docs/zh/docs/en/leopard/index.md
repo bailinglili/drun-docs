@@ -3,34 +3,46 @@ hide:
   - toc
 ---
 
-# Wallet
+# Expense Center
 
-The expense center serves as a one-stop financial platform, providing functions such as top-up, expense viewing, bill and voucher details. Users can monitor the consumption of various resources in real-time, clearly understand bill details, usage, and payment status, helping enterprises optimize resource allocation, control costs, and improve financial transparency.
+The Expense Center is the unified expense management entry point on the d.run platform, providing functions such as transaction records, order management, bill queries, vouchers, quota management, and referral activities. You can review consumption details, manage bills and vouchers, and exercise fine-grained control over sub-accounts' fund usage.
 
-After signing in, a primary account can use the Wallet to top up and view balance and voucher information.
+<div class="grid cards" markdown>
 
-![Primary account wallet](images/main-account-wallet-en.png){width=900px}
+-   :material-format-list-bulleted:{ .lg .middle } __[Transactions](./transactions.md)__
 
-If the primary account has not set a quota for the sub-account, the sub-account can view the balance shared with the primary account after signing in, but cannot top up or manage the wallet.
+    ---
 
-![Sub-account wallet](images/sub-account-wallet-en.png){width=900px}
+    View every fund movement in your account, with filters by account, transaction number, and time.
 
-You can top-up your account online in the **Wallet** , and the top-up amount can be used to purchase various products on the platform.
+-   :material-clipboard-list-outline:{ .lg .middle } __[Orders](./orders.md)__
 
-!!! note
+    ---
 
-    1. The top-up amount can only be invoiced after consumption.
-    2. If you need an invoice, please contact customer service on the official website.
+    Query and manage orders, including product information, resource specifications, and amounts.
 
-## Steps
+-   :material-file-document-outline:{ .lg .middle } __[Bills](./bills.md)__
 
-1. Go to **Wallet**, enter the top-up amount. The amount must be greater than 0 and can have a maximum of two decimal places. Then select the payment method.
+    ---
 
-2. Click the **Top-up Now** button to be redirected to a third-party payment channel to complete the payment.
+    Review expenses across multiple dimensions, view bill details and monthly bills, and export them for reconciliation.
 
-    ![charge](images/charge.png){width=900px}
+-   :material-cash-outline:{ .lg .middle } __[Billing Rules](./pricing-rules.md)__
 
-3. After the top-up is completed, check the total balance of your account in **Balance** ,
-   and you can view the top-up records in **Transactions**.
+    ---
 
-[Register and Try d.run](https://console.d.run/){ .md-button .md-button--primary }
+    Learn about the platform's billing mechanism, product pricing standards, and expense management policies.
+
+-   :material-undo-variant:{ .lg .middle } __[Refund Policy](./refunds.md)__
+
+    ---
+
+    Learn about refund policies and application processes for different product types and billing models.
+
+-   :material-ticket-outline:{ .lg .middle } __[Vouchers](./voucher.md)__
+
+    ---
+
+    Activate vouchers with redemption codes and offset eligible consumption under the usage rules.
+
+</div>
