@@ -27,7 +27,7 @@ The Expense Center is the unified expense management entry point on the d.run pl
 
     Review expenses across multiple dimensions, view bill details and monthly bills, and export them for reconciliation.
 
--   :material-cash-outline:{ .lg .middle } __[Billing Rules](./pricing-rules.md)__
+-   :material-currency-cny:{ .lg .middle } __[Billing Rules](./pricing-rules.md)__
 
     ---
 
