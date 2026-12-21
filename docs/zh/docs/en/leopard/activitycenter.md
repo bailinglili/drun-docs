@@ -44,4 +44,4 @@ The platform provides a transparent dashboard for you to view promotion results 
 For valid referrals that meet the activity rules, the system automatically distributes rewards based on the current activity configuration.
 
 - **Distribution Rule:** After the invitee completes a specified task (such as successful registration or first top-up), the system automatically issues a **voucher** to the user who made the referral.
-- **How to View:** Awarded vouchers are automatically synced to your **Voucher List**, where you can apply them to offset charges following the "usage rules" described above.
+- **How to View:** Awarded vouchers are automatically synced to your **Voucher List**, where you can apply them to offset charges following the [Usage Rules](./voucher.md#usage-rules).
