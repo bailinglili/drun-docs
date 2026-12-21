@@ -42,9 +42,9 @@ The primary account can perform the following operations on sub-accounts:
 - Supports expense statistics and analysis by sub-account  
 - Bills and transaction details show specific consumption per sub-account  
 
-## Expense Center Permissions
+## Billing Center Permissions
 
-After the primary account enables sub-accounts, the visibility and data scope in the Expense Center are as follows:
+After the primary account enables sub-accounts, the visibility and data scope in the Billing Center are as follows:
 
 | Feature | Primary account | Sub-account |
 | --- | --- | --- |
