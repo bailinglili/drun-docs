@@ -27,7 +27,7 @@ hide:
 
     多维度统计费用，查看账单明细与月账单，支持导出与对账。
 
--   :material-cash-outline:{ .lg .middle } __[计费规则](./pricing-rules.md)__
+-   :material-currency-cny:{ .lg .middle } __[计费规则](./pricing-rules.md)__
 
     ---
 

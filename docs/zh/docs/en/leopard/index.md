@@ -3,9 +3,9 @@ hide:
   - toc
 ---
 
-# Expense Center
+# Billing Center
 
-The Expense Center is the unified expense management entry point on the d.run platform, providing functions such as transaction records, order management, bill queries, vouchers, quota management, and referral activities. You can review consumption details, manage bills and vouchers, and exercise fine-grained control over sub-accounts' fund usage.
+The Billing Center is the unified expense management entry point on the d.run platform, providing functions such as transaction records, order management, bill queries, vouchers, quota management, and referral activities. You can review consumption details, manage bills and vouchers, and exercise fine-grained control over sub-accounts' fund usage.
 
 <div class="grid cards" markdown>
 
@@ -27,7 +27,7 @@ The Expense Center is the unified expense management entry point on the d.run pl
 
     Review expenses across multiple dimensions, view bill details and monthly bills, and export them for reconciliation.
 
--   :material-cash-outline:{ .lg .middle } __[Billing Rules](./pricing-rules.md)__
+-   :material-currency-cny:{ .lg .middle } __[Billing Rules](./pricing-rules.md)__
 
     ---
 
