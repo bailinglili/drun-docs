@@ -18,7 +18,7 @@ File storage is mainly used to store data, source code, and other files. You can
 
 ## Steps to Operate
 
-1. Log in to d.run, go to **Compute Cloud** -> **File Storage**, select a nearby region,
+1. Log in to d.run, go to **Compute Platform** -> **File Storage**, select a nearby region,
    and click **Initialize file storage** to start the initialization.
 
     ![Initialize File Storage 1](../images/storage01.png)

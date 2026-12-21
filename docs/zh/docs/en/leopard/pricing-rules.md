@@ -76,7 +76,7 @@ The platform adopts an enterprise-grade multi-layer billing architecture, consis
 - **Settlement**: Hourly on the clock  
 - **Billing mode**: Pay-as-you-go  
 
-### MaaS (Model as a Service)
+### Model Service
 
 **Billing mode**: Pay-as-you-go, based on actual calls  
 
@@ -106,7 +106,7 @@ The platform adopts an enterprise-grade multi-layer billing architecture, consis
 | Container Instance | Pay-as-you-go | Resource launch      | Hourly or when resource stops | Per-second billing |
 |                  | Subscription   | Order payment success | Refund supported by usage   | More cost-effective for long-term, flexible refund |
 | File Storage     | Pay-as-you-go  | Exceeding 20GB quota | Hourly                      | 20GB free quota, extra usage billed |
-| MaaS Model Service | Pay-as-you-go | Actual API call      | By billing cycle            | Text billed by tokens, image billed per generation |
+| Model Service | Pay-as-you-go | Actual API call      | By billing cycle            | Text billed by tokens, image billed per generation |
 | Private Model    | Pay-as-you-go  | Resource launch      | Hourly or when resource stops | Supports dynamic scaling, billed by new config |
 
 ## Expense Management Recommendations
