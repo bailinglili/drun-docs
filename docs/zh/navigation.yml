@@ -8,7 +8,7 @@ nav:
           - 快速入门: clawos/quickstart.md
           - 飞书集成: clawos/feishu-integration.md
           - 常见问题: clawos/faq.md
-      - 算力云:
+      - 算力管理平台:
           - 算力市场: zestu/index.md
           - 容器实例:
               - 创建容器实例: zestu/instance.md
@@ -93,7 +93,7 @@ nav:
   - 视频教程:
       - 索引: videos/index.md
       - 注册与登录: videos/login.md
-      - 算力云: videos/zestu.md
+      - 算力管理平台: videos/zestu.md
       - 大模型服务平台: videos/models.md
       - AI 应用: videos/ai-app.md
       - 费用中心: videos/bills.md
@@ -153,7 +153,7 @@ plugins:
                 首页: Home
                 d.run 文档: d.run Documentation
                 注册账号: Register Account
-                算力云: Compute Cloud
+                算力管理平台: Compute Cloud
                 算力市场: Compute Market
                 容器实例: Container Instances
                 创建容器实例: Create Instance
