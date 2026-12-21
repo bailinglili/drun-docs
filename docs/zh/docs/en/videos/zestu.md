@@ -1,4 +1,4 @@
-# Compute Cloud
+# Compute Platform
 
 This page lists practical videos related to the compute market, container instances, and file storage.
 

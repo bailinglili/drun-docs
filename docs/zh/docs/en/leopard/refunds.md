@@ -22,7 +22,7 @@ By default, automatic refunds are credited back to the account wallet balance. T
 - **Free quota**: No refund applies within the 20GB free quota  
 - **Excess usage**: Charged based on actual usage, stops automatically after deletion  
 
-**MaaS Model Service**
+**Model Service**
 
 - **Refund method**: Charged based on actual usage; no prepayment, hence no refund required  
 - **Billing stop**: No further charges once calls stop  

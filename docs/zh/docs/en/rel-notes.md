@@ -40,7 +40,7 @@ This page outlines key feature updates for d.run.
 
 ## 2025-09-29
 
-### Compute Cloud v0.11.0
+### Compute Platform v0.11.0
 
 #### 🚀 New Features
 
@@ -76,7 +76,7 @@ This page outlines key feature updates for d.run.
 
 ## 2025-08-30
 
-### Compute Cloud v0.10.0
+### Compute Platform v0.10.0
 
 #### 🚀 New Features
 
@@ -100,7 +100,7 @@ This page outlines key feature updates for d.run.
 
 ## 2025-07-30
 
-### Compute Cloud v0.8.0
+### Compute Platform v0.8.0
 
 #### 🚀 New Features
 
@@ -114,16 +114,16 @@ This page outlines key feature updates for d.run.
 
 #### ⚡ Enhancements
 
-- **[Compute Cloud]** Improved compute cloud audit log event entries.
-- **[Compute Cloud]** Improved Zestu alert rules.
+- **[Compute Platform]** Improved Compute Platform audit log event entries.
+- **[Compute Platform]** Improved Zestu alert rules.
 - **[Container Instance]** Improved event display for abnormal runtime states.
 - **[Image Registry]** Improved image name display.
 - **[Image Registry]** Improved error messages for failed system disk save attempts during shutdown.
 
 #### 🐛 Bug Fixes
 
-- **[Compute Cloud]** Fixed missing CPU and memory info for existing container instances after upgrade.
-- **[Compute Cloud]** Fixed issue where modifying image registry info in admin caused image save failures.
+- **[Compute Platform]** Fixed missing CPU and memory info for existing container instances after upgrade.
+- **[Compute Platform]** Fixed issue where modifying image registry info in admin caused image save failures.
 
 ### LLM Studio (WS Mode – Private Cloud) v0.8
 
@@ -132,8 +132,8 @@ This page outlines key feature updates for d.run.
 - **[Admin Console]** Model list display.
 - **[Admin Console]** Supports batch importing models from URLs.
 - **[Admin Console]** Supports creating models.
-- **[Admin Console]** MaaS model list display.
-- **[Admin Console]** Supports adding MaaS models.
+- **[Admin Console]** model list display.
+- **[Admin Console]** Supports adding models.
 - **[Admin Console]** Supports adding multiple upstream endpoint configurations.
 - **[Admin Console]** Supports rate limiting per API key.
 - **[Admin Console]** Supports rate limiting per workspace.
@@ -145,13 +145,13 @@ This page outlines key feature updates for d.run.
 
 ## 2025-06-29
 
-### Compute Cloud v0.7.0
+### Compute Platform v0.7.0
 
 #### 🚀 New Features
 
 * [Container Instance] Support remounting file mount paths when changing configurations
-* [Compute Cloud] Integrated with audit logging
-* [Compute Cloud] Support retrieving operational metrics such as GPU utilization and memory usage for all GPUs under a container
+* [Compute Platform] Integrated with audit logging
+* [Compute Platform] Support retrieving operational metrics such as GPU utilization and memory usage for all GPUs under a container
 * [Container Registry] Added duplicate username check for container registry accounts
 
 #### ⚡ Enhancements & Optimizations
@@ -171,7 +171,7 @@ This page outlines key feature updates for d.run.
 
 ## 2025-05-30
 
-### Compute Cloud v0.6.0
+### Compute Platform v0.6.0
 
 #### 🚀 New Features
 
@@ -182,7 +182,7 @@ This page outlines key feature updates for d.run.
 * [Container Registry] Enabled manual saving of container instance images.
 * [Container Registry] Added support for changing the container registry password.
 * [File Storage] After 15 days of overdue payment, file storage will be automatically downsized to the free 20GB tier and users will be notified via SMS.
-* [Compute Cloud Admin View] Added support for linking the `gateway protocol`, `networkSupported`, and `SERVICE_PROTOCOL` parameters—only one of these needs to be configured.
+* [Compute Platform Admin View] Added support for linking the `gateway protocol`, `networkSupported`, and `SERVICE_PROTOCOL` parameters—only one of these needs to be configured.
 
 #### ⚡ Enhancements & Optimizations
 
@@ -210,7 +210,7 @@ This page outlines key feature updates for d.run.
 
 ## 2025-01-22
 
-### Compute Cloud v0.1.0
+### Compute Platform v0.1.0
 
 - [Compute Market] Quickly purchase various types of GPU resources from the marketplace  
 - [Container Instance] Lifecycle management (create/delete/start/stop) supported  

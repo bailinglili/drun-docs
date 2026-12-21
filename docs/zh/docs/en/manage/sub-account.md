@@ -109,7 +109,7 @@ Key operations performed by primary and sub-accounts are recorded in Operation A
 The Operation Audits page supports the following filters:
 
 - **Account**: Select the primary account or a sub-account to view.
-- **Module**: Filter records by product module, including Compute Cloud, LLM Studio, Global Management, and Billing Center.
+- **Module**: Filter records by product module, including Compute Platform, LLM Studio, Global Management, and Billing Center.
 - **Time range**: Filter audit records by a specified time range.
 
 Audit records include the following fields:

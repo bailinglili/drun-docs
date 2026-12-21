@@ -230,7 +230,7 @@ The dramatic performance improvements demonstrated in these benchmarks are what 
 
 **Alibaba Cloud**, for instance, is integrating this precise routing strategy into its **Alibaba Cloud Container Service for Kubernetes (ACK) Gateway with Inference Extension (GIE).**  To further enhance their production deployments for models like **Qwen** and **DeepSeek**, they are developing a disaggregated tokenization service to support complimentary features, with the goal of contributing this work back to the llm-d community. The end to end capabilities are already being validated in customer simulation environments.
 
-This same potential has led **DaoCloud** to enhance its **d.run** **Model-as-a-Service (MaaS)** platform for accelerating inference of **DeepSeek** and other advanced models, adopting distributed inference with P/D disaggregation and advanced  KV-cache architectures via **Kubernetes**, **vLLM**, and **llm-d**. Kay Yan emphasizes: "intelligent KV-cache management enables more adaptive and cost-effective inference architectures".
+This same potential has led **DaoCloud** to enhance its d.run model service platform for accelerating inference of **DeepSeek** and other advanced models, adopting distributed inference with P/D disaggregation and advanced  KV-cache architectures via **Kubernetes**, **vLLM**, and **llm-d**. Kay Yan emphasizes: "intelligent KV-cache management enables more adaptive and cost-effective inference architectures".
 
 ## What's Next: Extending the Cache-Aware Paradigm
 

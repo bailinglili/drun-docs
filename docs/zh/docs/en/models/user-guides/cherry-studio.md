@@ -24,7 +24,7 @@ Enter your API Key and API Host obtained from d.run:
 
 - API Key: Enter your API Key
 - API Host:
-    - For MaaS, use `https://chat.d.run`
+    - For model service, use `https://chat.d.run`
     - For independently deployed models, refer to the model instance details, typically `https://<region>.d.run`
 
 ### Managing Available Models

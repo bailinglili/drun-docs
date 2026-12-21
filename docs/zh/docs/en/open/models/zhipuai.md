@@ -7,7 +7,7 @@ hide:
 
 [Zhipu AI](https://www.zhipuai.cn/) is dedicated to creating a new generation of cognitive intelligent LLMs, focusing on innovation in LLMs in China, and linking hundreds of millions of users in the physical world through cognitive LLMs. 
 
-Based on a complete model ecosystem and full-process technical support, Zhipu AI emphasizes the research and development of ultra-large-scale training models, launching the conversation model ChatGLM. At the same time, it practices the market concept of Model as a Service (MaaS) by launching an open platform for LLM MaaS.
+Based on a complete model ecosystem and full-process technical support, Zhipu AI emphasizes the research and development of ultra-large-scale training models, launching the conversation model ChatGLM. At the same time, it practices the market concept of model service by launching an open platform for LLM models.
 
 On March 14, 2023, ChatGLM 1.0 started an invitation-only beta test. ChatGLM references the design concept of ChatGPT, injecting code pre-training into the hundred billion parameter base model GLM-130B, and achieving human intention alignment through techniques such as supervised fine-tuning. It boasts advantages such as bilingual support, high precision, fast inference, reproducibility, and cross-platform compatibility. 
 
