@@ -34,8 +34,14 @@ Currently, in the [Certified Kubernetes - AI Platform](https://landscape.cncf.io
 <abbr title="DaoCloud Runs Intelligence">d.run</abbr> supports account registration via mobile phone and email.
 
 1. Click **Register** on the login window.
-1. Fill in the username, email, phone number, receive and fill in the verification code,
-   then check the box:
+1. Enter the registration information requested on the page:
+
+    - **Username (optional):** Enter a custom username, or leave this field blank and the system will generate one for you. Custom usernames must follow the [username rules used when an administrator creates a user](https://daocloud.feishu.cn/wiki/Sg7iwA4uEi3ZSnkTzkBc29linKh). Your username is used to sign in.
+    - **Phone number:** Select a country or region calling code, then enter your phone number.
+    - **Password:** Set a password for signing in. Follow the requirements shown on the registration page.
+    - **SMS verification code:** Click **Get Verification Code**, then enter the code you receive by text message.
+
+   After completing the fields, select the checkbox:
    
     ☑️ **I agree to the terms and conditions of [Platform Service Agreement](./service/index.md)**
 
@@ -45,7 +51,7 @@ Currently, in the [Certified Kubernetes - AI Platform](https://landscape.cncf.io
         If you are prompted that the email is already registered, you can return to the login page,
         click **Forgot Password** , and enter your registered email to reset the password.
 
-1. Click **Register**. After successful registration, you will return to the login page, enter your username or email, and log in to your account.
+1. Review your information and click **Register Now**. After registration succeeds, you will return to the login page. Sign in with your username or email. If you already have an account, click **Log In** to return to the login page.
 
 You can now start purchasing computing resources.
 
