@@ -68,6 +68,7 @@ nav:
           - 我的反馈: dak/my-feedback/my-feedback.md
       - 费用中心:
           - 钱包: leopard/index.md
+          - 商品与优惠管理: leopard/products.md
           - 收支明细: leopard/transactions.md
           - 订单管理: leopard/orders.md
           - 账单管理:
@@ -211,6 +212,7 @@ plugins:
                 改进意见: Suggestions
                 我的反馈: My Feedback
                 费用中心: Billing Center
+                商品与优惠管理: Product and Promotion Management
                 钱包: Wallet
                 收支明细: Transactions
                 订单管理: Orders
