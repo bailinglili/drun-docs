@@ -9,6 +9,8 @@ hide:
 
 By default, sub-accounts share the primary account's real balance. Once Credit Limit is enabled, a sub-account can only view and use the **virtual wallet balance** allocated to it. When the virtual balance reaches the preset threshold, the system triggers the corresponding service protection mechanism. When a sub-account's virtual wallet balance changes from positive to negative, the system immediately sends an arrears notification SMS to the phone number bound to that sub-account.
 
+On Compute Cloud, the amount counted for a sub-account limit includes both its cash balance and voucher balance. This combined calculation is currently supported only for Compute Cloud.
+
 ## Steps
 
 1. In the **Credit Limit** list, you can view all sub-accounts with a limit policy and their running status.
@@ -28,5 +30,5 @@ By default, sub-accounts share the primary account's real balance. Once Credit L
 | Field | Description |
 | --- | --- |
 | Sub-account Name | The username of the sub-account with a limit policy configured. |
-| Available Amount | The balance threshold a sub-account is allowed to consume. When the virtual balance reaches this value, the account is considered in arrears. |
+| Available Amount | The balance threshold a sub-account is allowed to consume. When the virtual balance reaches this value, the account is considered in arrears. For Compute Cloud, the limit calculation includes both cash and voucher balances. |
 | Stop service when in arrears | A status toggle. When enabled, arrears will automatically stop the sub-account's related resources. |
