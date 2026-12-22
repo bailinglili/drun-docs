@@ -8,12 +8,13 @@ nav:
           - 快速入门: clawos/quickstart.md
           - 飞书集成: clawos/feishu-integration.md
           - 常见问题: clawos/faq.md
-      - 算力云:
+      - 算力管理平台:
           - 算力市场: zestu/index.md
           - 容器实例:
               - 创建容器实例: zestu/instance.md
               - 创建包年包月容器实例: zestu/instance-prepaid.md
               - 容器实例开关机: zestu/instance-on-off.md
+              - 容器实例更换配置: zestu/instance-update.md
               - 通过容器实例使用 DeepSeek: zestu/deepseek.md
               - JupyterLab: zestu/instance/jupyter.md
               - SSH: zestu/instance/ssh.md
@@ -67,7 +68,7 @@ nav:
               - 改进意见: dak/data-analysis/suggestions.md
           - 我的反馈: dak/my-feedback/my-feedback.md
       - 费用中心:
-          - 钱包: leopard/index.md
+          - 概览: leopard/index.md
           - 商品与优惠管理: leopard/products.md
           - 收支明细: leopard/transactions.md
           - 订单管理: leopard/orders.md
@@ -93,7 +94,7 @@ nav:
   - 视频教程:
       - 索引: videos/index.md
       - 注册与登录: videos/login.md
-      - 算力云: videos/zestu.md
+      - 算力管理平台: videos/zestu.md
       - 大模型服务平台: videos/models.md
       - AI 应用: videos/ai-app.md
       - 费用中心: videos/bills.md
@@ -133,32 +134,6 @@ nav:
           - AI 流程编排化算力为算利: blogs/2024/0403-cp-to-profit.md
           - 谁将替代 Transformer: blogs/2024/0327-transformer.md
           - 金融行业迎来大模型时代: blogs/2024/0326-compute-power.md
-  - 智海拾贝:
-      - 索引: open/index.md
-      - 大模型:
-          - ChatGPT: open/models/openai.md
-          - Hugging Face: open/models/huggingface.md
-          - 月之暗面: open/models/moonshot.md
-          - Claude 3: open/models/claude.md
-          - 国内大模型汇总: open/models/china.md
-      - 硬件厂商:
-          - Nvidia: open/hardware/nvidia.md
-          - 华为: open/hardware/huawei.md
-          - 天数智芯: open/hardware/illuvatar.md
-      - 国内 AI 先锋企业:
-          - 阿里巴巴: open/pioneers/alibaba.md
-          - 百川智能: open/pioneers/baichuan.md
-          - 百度: open/pioneers/baidu.md
-          - 汉王科技: open/pioneers/hw99.md
-          - 科大讯飞: open/pioneers/iflytek.md
-          - 旷视科技: open/pioneers/megvii.md
-          - 商汤科技: open/pioneers/sensetime.md
-          - 思必驰: open/pioneers/aispeech.md
-          - 腾讯: open/pioneers/tencent.md
-          - 图森未来: open/pioneers/tusimple.md
-          - 云从科技: open/pioneers/cloudwalk.md
-          - 云知声: open/pioneers/unisound.md
-          - 字节跳动: open/pioneers/bytedance.md
   - 联系我们: contact/index.md
 
 # i18n
@@ -179,11 +154,12 @@ plugins:
                 首页: Home
                 d.run 文档: d.run Documentation
                 注册账号: Register Account
-                算力云: Compute Cloud
+                算力管理平台: Compute Cloud
                 算力市场: Compute Market
                 容器实例: Container Instances
                 创建容器实例: Create Instance
                 容器实例开关机: Power on/off
+                容器实例更换配置: Update Container Instance Configuration
                 文件存储: File Storage
                 大模型服务平台: LLM Studio
                 模型广场: Model Gallery
@@ -246,29 +222,6 @@ plugins:
                 AI 流程编排化算力为算利: Transforms Compute into Profit
                 谁将替代 Transformer: Who Will Replace the Transformer
                 金融行业迎来大模型时代: Fintech Welcomes the LLM Era
-                智海拾贝: Knowledge from AI Industry
-                大模型: LLM
-                OpenAI: OpenAI
-                Hugging Face: Hugging Face
-                月之暗面: Moonshot
-                Claude 3: Claude 3
-                硬件厂商: Hardware Manufacturers
-                华为: Huawei
-                天数智芯: Iluvatar
-                国内 AI 先锋企业: Domestic AI Pioneers
-                阿里巴巴: Alibaba
-                百川智能: Baichuan Intelligence
-                百度: Baidu
-                汉王科技: Hanvon Technology
-                科大讯飞: iFlytek
-                旷视科技: Megvii Technology
-                商汤科技: SenseTime
-                思必驰: iFlytek
-                腾讯: Tencent
-                图森未来: TuSimple
-                云从科技: CloudWalk Technology
-                云知声: UniSound
-                字节跳动: ByteDance
                 联系我们: Contact Us
                 2025 年人工智能趋势展望: AI Trend in 2025
                 模型调用: Model Invocation

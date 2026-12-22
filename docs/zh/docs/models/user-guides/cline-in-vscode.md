@@ -29,7 +29,7 @@
 - Base URL：输入 `https://chat.d.run/v1`
 - API Key：输入您的 API Key
 - Model ID：输入您的 Model ID
-    - 可以从 d.run 的模型广场获取，MaaS 模型开头为 public/deeepseek-r1
+    - 可以从 d.run 的模型广场获取，模型开头为 public/deeepseek-r1
     - 独立部署的模型服务，可以从模型服务列表获取
 
 ![Cline](../images/cline-in-vscode-3.png)

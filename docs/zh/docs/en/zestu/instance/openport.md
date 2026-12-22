@@ -12,11 +12,11 @@ This guide uses **nginx** as an example to demonstrate how to open a port using 
 ## Prerequisites
 
 - Logged in to your d.run account
-- A container instance has already been [created via Compute Cloud](../instance.md), and its status is **Running**
+- A container instance has already been [created via Compute Platform](../instance.md), and its status is **Running**
 
 ## Steps
 
-1. Log in to your **d.run** account. In the top navigation bar, click **Compute Cloud**, then click **Container Instances** in the left sidebar. Choose the container instance you want to configure.
+1. Log in to your **d.run** account. In the top navigation bar, click **Compute Platform**, then click **Container Instances** in the left sidebar. Choose the container instance you want to configure.
 
     <!-- ![Container Instance List](../images/ins1.png) -->
 

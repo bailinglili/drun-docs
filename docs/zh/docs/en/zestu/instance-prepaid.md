@@ -21,7 +21,7 @@ Plus, d.run offers flexible auto-renewal and management features to help you opt
 
 ## How to Subscribe
 
-1. Log in to d.run and go to **Compute Cloud**. By default, you’ll land in the **Compute Marketplace**, where **Annual/Monthly** billing is available.  
+1. Log in to d.run and go to **Compute Platform**. By default, you’ll land in the **Compute Marketplace**, where **Annual/Monthly** billing is available.  
    Choose the GPU type you need and click **Buy Now**; or switch to **Container Instances** and click **Create**.
 
 
@@ -57,7 +57,7 @@ When selecting annual/monthly billing, configure the following:
 
 After creating an instance, you can update the auto-renewal mode at any time:
 
-1. Go to **Compute Cloud** -> **Container Instances** and locate your instance.  
+1. Go to **Compute Platform** -> **Container Instances** and locate your instance.  
 2. Click the instance menu and select **Change Renewal Mode**.  
 3. Adjust the renewal type and duration as needed.
 

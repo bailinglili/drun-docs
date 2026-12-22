@@ -24,7 +24,7 @@ Add your API Key and API Host obtained from d.run:
 
 - **API Key**: Enter your API Key
 - **API Host**:
-    - For MaaS: Use `https://chat.d.run`
+    - For model service: Use `https://chat.d.run`
     - For independently deployed model services, refer to the model instance details, typically `https://<region>.d.run`
 - **Custom Model**: Specify as `public/deepseek-r1`
 

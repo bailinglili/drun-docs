@@ -31,7 +31,7 @@ Open the Cline configuration page:
 - **Base URL**: Enter `https://chat.d.run/v1`
 - **API Key**: Input your API key
 - **Model ID**: Enter your model ID
-    - Obtainable from d.run's Model Square, with MaaS models prefixed as public/deeepseek-r1
+    - Obtainable from d.run's Model Square, with models prefixed as public/deeepseek-r1
     - For independently deployed models, retrieve it from the model service list
 
 ![Cline](../images/cline-in-vscode-3.png)

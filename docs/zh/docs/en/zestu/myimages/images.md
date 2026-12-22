@@ -13,7 +13,7 @@ This helps prevent data loss and simplifies the process of creating new containe
 
 ## Initialize Image Repository
 
-1. Log in to d.run, go to **Compute Cloud** -> **My Images**, select a region, and click **Initialize Image Repository**.
+1. Log in to d.run, go to **Compute Platform** -> **My Images**, select a region, and click **Initialize Image Repository**.
 
     <!-- ![My Images](../images/image01.png) -->
 
@@ -36,7 +36,7 @@ To create a new container instance using a saved image:
 
 ## Delete Image or Image Tags
 
-1. In **Compute Cloud** -> **My Images**, find the image you want to delete and click **Delete** in the action column.
+1. In **Compute Platform** -> **My Images**, find the image you want to delete and click **Delete** in the action column.
 
     <!-- ![Delete Image](../images/image06.png) -->
 

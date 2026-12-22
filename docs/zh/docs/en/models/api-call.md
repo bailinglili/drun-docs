@@ -2,12 +2,12 @@
 
 d.run offers two ways to host large language models. You can choose based on your needs:
 
-* **MaaS by Token**: Billed by token usage. Resources are shared, and users can call models without deploying their own instances.
+* **Model by Token**: Billed by token usage. Resources are shared, and users can call models without deploying their own instances.
 * **Dedicated Model Service**: Users get exclusive instances, billed by instance, with no limit on API call volume.
 
 ## Currently Supported Models and Hosting Options
 
-| Model Name                    | MaaS by Token | Dedicated Service |
+| Model Name                    | Model by Token | Dedicated Service |
 | ----------------------------- | ------------- | ----------------- |
 | 🔥 DeepSeek-R1                | ✅             |                   |
 | 🔥 DeepSeek-V3                | ✅             |                   |
@@ -28,14 +28,14 @@ A model endpoint is a URL or API address users can send requests to in order to 
 
 | Access Method     | Endpoint             |
 | ----------------- | -------------------- |
-| MaaS by Token     | `https://chat.d.run` |
+| Model by Token     | `https://chat.d.run` |
 | Dedicated Service | `<region>.d.run`     |
 
 ## Example API Usage
 
-### Using MaaS by Token
+### Using Model by Token
 
-To call a model via MaaS by Token, follow these steps:
+To call a model via Model by Token, follow these steps:
 
 1. **Get an API Key**: Log in to the user console and [create a new API key](./apikey.md)
 2. **Set the Endpoint**: Set your SDK's endpoint to `https://chat.d.run`
@@ -86,7 +86,7 @@ print(response.choices[0].text)
 
 ### Q1: How should I choose the invocation method?
 
-* **MaaS by Token**: Best for lightweight or infrequent use cases.
+* **Model by Token**: Best for lightweight or infrequent use cases.
 * **Dedicated Instance**: Ideal for high-performance and high-frequency usage.
 
 ### Q2: How do I view my API Key?
@@ -95,7 +95,7 @@ Log in to the user console and go to the API Key management page. See [API Key M
 
 ### Q3: How do I find the model name?
 
-* For MaaS by Token, model names follow the format `public/<model_name>`, such as `public/deepseek-r1`, which can be found on the model details page.
+* For model service by Token, model names follow the format `public/<model_name>`, such as `public/deepseek-r1`, which can be found on the model details page.
 * For dedicated services, model names follow the format `<username>/<model_name>`, such as `u-1100a15812cc/qwen2`, and can be copied directly from your model list.
 
 ### Q4: How is pricing calculated for dedicated model instances?
