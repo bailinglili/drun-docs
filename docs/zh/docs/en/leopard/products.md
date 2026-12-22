@@ -1,4 +1,4 @@
-# Product and Promotion Management
+# Product Management
 
 The management platform provides product, voucher, and discount management. Administrators can maintain product SKUs, create and distribute vouchers, and configure user or platform discounts.
 
